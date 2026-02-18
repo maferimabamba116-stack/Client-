@@ -17,7 +17,7 @@
       font-family: 'Playfair Display', serif;
       color: #ffffff;
       overflow-x: hidden;
-      overflow-y: auto; /* ✅ permet de tout lire */
+      overflow-y: auto;
     }
 
     /* 💖 Cœurs animés */
@@ -42,59 +42,26 @@
       }
     }
 
-    /* 📦 Conteneur principal */
-    .container {
+    /* 💌 Message centré */
+    .center-message {
       position: relative;
       z-index: 1;
-      max-width: 700px;
-      margin: 40px auto;
-      padding: 35px 30px;
-      background: rgba(255,255,255,0.18);
-      backdrop-filter: blur(12px);
-      border-radius: 22px;
-      box-shadow: 0 10px 35px rgba(0,0,0,0.35);
-      border: 1px solid rgba(255,255,255,0.25);
-    }
-
-    .title {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
       font-family: 'Great Vibes', cursive;
       font-size: 3em;
-      text-align: center;
-      margin-bottom: 20px;
       color: #fff;
       text-shadow: 0 3px 8px rgba(0,0,0,0.4);
-    }
-
-    .message {
-      font-size: 1.2em;
-      line-height: 1.8;
-      text-align: center;
-      text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
-    }
-
-    .signature {
-      margin-top: 30px;
-      font-size: 1.1em;
-      font-style: italic;
-      font-weight: 600;
-      text-align: center;
-      text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+      padding: 20px;
     }
 
     /* 📱 Mobile */
     @media (max-width: 600px) {
-      .container {
-        margin: 20px;
-        padding: 25px 20px;
-      }
-
-      .title {
-        font-size: 2.4em;
-      }
-
-      .message {
-        font-size: 1.05em;
-        line-height: 1.7;
+      .center-message {
+        font-size: 2.2em;
       }
     }
   </style>
@@ -116,30 +83,10 @@
   </script>
 
   <!-- 💌 Message -->
-  <div class="container">
-    <div class="title">Ma Laurelle ❤️</div>
-
-    <div class="message">
-      Je sais que je ne suis pas un ange.  
-      <br><br>
-      J’ai fauté, j’ai joué avec ce que j’avais de plus précieux : toi.  
-      <br><br>
-      Je suis peut-être un bad boy,  
-      mais aujourd’hui je suis un homme qui te choisit,  
-      qui te respecte  
-      et qui veut aller loin avec toi sur une vraie base.  
-      <br><br>
-      Cette montre compte le temps… ⌛  
-      mais moi, je compte chaque seconde pour te prouver  
-      que ton cœur est en sécurité avec le mien. ❤️  
-      <br><br>
-      Juste aime-moi pour qui je suis vraiment.
-    </div>
-
-    <div class="signature">
-      — Avec tout mon cœur 💖
-    </div>
+  <div class="center-message">
+    Merci d’exister mon Elifel ❤️
   </div>
 
 </body>
 </html>
+
